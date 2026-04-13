@@ -1,30 +1,42 @@
+```
+# Build artifacts and compiled files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.exe
+*.out
 
-float.py
+# Arduino/STM32 build directories
+build/
+dist/
+*.bin
+*.hex
+*.elf
 
-table.py
+# Dependencies
+.libs/
+.pio/
+.platformio/
 
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# OS files
 .DS_Store
+Thumbs.db
 
-reference/hardware/v0.2/~$schematic v0.2_bom.xlsx
-
-reference/hardware/v0.4/gerbers/Archive.zip
-
-.pioenvs
-.pio
-.piolibdeps
-.clang_complete
-.gcc-flags.json
-.project
-.vscode
-.build
-.kicad_pcb-bak
-.vscode/c_cpp_properties.json
-.vscode/launch.json
-.vscode/.browse.c_cpp.db*
-speeduino/board_samd21*
-reference/doxygen
-speeduino.ino.cpp
-test/output_export.cpp
-misra/.results
-~$*
-local.ini
+# Environment files
+.env
+.env.local
+*.env.*
+```
