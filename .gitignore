@@ -1,42 +1,46 @@
 ```
-# Build artifacts and compiled files
+# Build artifacts
 *.o
 *.obj
-*.a
-*.lib
-*.so
-*.dll
-*.exe
 *.out
 
-# Arduino/STM32 build directories
-build/
-dist/
-*.bin
-*.hex
-*.elf
-
 # Dependencies
-.libs/
-.pio/
-.platformio/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
 
-# IDE and editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-*.tmp
-
-# Logs
+# Logs and temporary files
 *.log
-
-# OS files
-.DS_Store
-Thumbs.db
+*.tmp
 
 # Environment files
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+*.zip
+
+# Debug files
+*.stackdump
 ```

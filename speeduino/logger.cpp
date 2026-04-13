@@ -125,15 +125,17 @@ static byte buildTestOutput(const statuses &current)
 
 byte buildSdCardStatus(const statuses &current)
 {
+  // SD logging removed - not compatible with pure C implementation
+  // All fields commented out as sdCard* fields are no longer in statuses struct
   bool bits[] = {
-    current.sdCardPresent,
-    current.sdCardType==1U,
-    current.sdCardReady,
-    current.sdCardLogging,
-    current.sdCardError,
+    false, // current.sdCardPresent - REMOVED
+    false, // current.sdCardType==1U - REMOVED
+    false, // current.sdCardReady - REMOVED
+    false, // current.sdCardLogging - REMOVED
+    false, // current.sdCardError - REMOVED
     false, // Unused
-    current.sdCardFS==1U,
-    current.sdCardUnused,
+    false, // current.sdCardFS==1U - REMOVED
+    false, // current.sdCardUnused - REMOVED
   };
   return setStatusBits(0, bits);
 }

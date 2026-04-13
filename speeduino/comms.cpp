@@ -21,11 +21,9 @@ A full copy of the license may be found in the projects root directory
 #include <FastCRC.h>
 #ifdef RTC_ENABLED
   #include "rtc_common.h"
-  #include "comms_sd.h"
+  // SD logging removed - not compatible with pure C implementation
 #endif
-#ifdef SD_LOGGING
-  #include "SD_logger.h"
-#endif
+// SD logging removed - not compatible with pure C implementation
 #include "units.h"
 #include "sensors.h"
 
@@ -59,9 +57,10 @@ static constexpr byte SERIAL_RC_BUSY_ERR   = 0x85U; //!< TS will wait and retry
 
 static constexpr uint8_t SEND_OUTPUT_CHANNELS = 48U; //!< Code for the "send output channels command"
 
-#if defined(RTC_ENABLED) && defined(SD_LOGGING)
-  #define COMMS_SD            
-#endif
+// SD logging removed - not compatible with pure C implementation
+// #if defined(RTC_ENABLED) && defined(SD_LOGGING)
+//   #define COMMS_SD            
+// #endif
 
 /// @defgroup group-serial-hard-coded-responses Hard coded response for some TS messages
 /// @{

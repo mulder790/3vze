@@ -285,22 +285,22 @@ struct statuses {
   long vvt2Duty; //Has to be a long for PID calcs (CL VVT control)
   byte outputsStatus;
 
-  // SD card status fields.
+  // SD card status fields - REMOVED: SD logging not compatible with pure C implementation
   // TODO: conditional compile on SD_LOGGING once board definition is separated from globals.h
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  bool sdCardPresent : 1; ///< true if a card is present, false if not
+  // bool sdCardPresent : 1; ///< true if a card is present, false if not
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  unsigned int sdCardType : 1; ///< 0==SD, 1==SDHC
+  // unsigned int sdCardType : 1; ///< 0==SD, 1==SDHC
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  bool sdCardReady : 1; ///< true if ready, false if not
+  // bool sdCardReady : 1; ///< true if ready, false if not
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  bool sdCardLogging : 1; ///< true if logging active, false if not
+  // bool sdCardLogging : 1; ///< true if logging active, false if not
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  bool sdCardError : 1;  ///< true if error, false if not
+  // bool sdCardError : 1;  ///< true if error, false if not
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  unsigned int sdCardFS : 1;  ///< File system type 0=no FAT16, 1=FAT32
+  // unsigned int sdCardFS : 1;  ///< File system type 0=no FAT16, 1=FAT32
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.
-  bool sdCardUnused : 1;  ///< true if unused, false if not
+  // bool sdCardUnused : 1;  ///< true if unused, false if not
 
   // airConStatus fields.
   // cppcheck-suppress misra-c2012-6.1 ; False positive - MISRA C:2012 Rule (R 6.1) permits the use of boolean for bit fields.

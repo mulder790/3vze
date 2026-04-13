@@ -21,10 +21,7 @@
 #include "acc_mc33810.h"
 #include "board_definition.h"
 #include "pages.h"
-#ifdef SD_LOGGING
-  #include "SD_logger.h"
-  #include "rtc_common.h"
-#endif
+// SD logging removed - not compatible with pure C implementation
 #include "fuel_calcs.h"
 #include "decoder_init.h"
 #include "scheduledIO_ign.h"
@@ -37,6 +34,8 @@
 // This minimizes RAM usage at no performance cost
 #pragma GCC optimize ("Os") 
 #endif
+
+// SD logging removed - not compatible with pure C implementation
 
 ///
 /// @brief Allow the user to reset the firmware storage (aka EPROM).
@@ -126,10 +125,7 @@ void initialiseAll(void)
     initBoard(115200); //This calls the current individual boards init function. See the board_xxx.ino files for these.
     initialiseTimers();
     
-  #ifdef SD_LOGGING
-    initRTC();
-    if(configPage13.onboard_log_file_style) { initSD(); }
-  #endif
+    // SD logging removed - not compatible with pure C implementation
 
     pPrimarySerial = &Serial; //Default to standard Serial interface
     currentStatus.allowLegacyComms = true; //Flag legacy comms as being allowed on startup

@@ -9,7 +9,8 @@
 #include "utilities.h"
 #include "sensors.h"
 #include "storage.h"
-#include "SD_logger.h"
+// SD logging removed - not compatible with pure C implementation
+// #include "SD_logger.h"
 #include "pages.h"
 #include "scheduledIO_ign.h"
 #include "scheduledIO_inj.h"
@@ -378,11 +379,12 @@ bool TS_CommandButtonsHandler(uint16_t buttonCommand)
       jumpToBootloader();
       break;
 
-#ifdef SD_LOGGING
-    case TS_CMD_SD_FORMAT: //Format SD card
-      formatExFat();
-      break;
-#endif
+    // SD logging removed - not compatible with pure C implementation
+    // #ifdef SD_LOGGING
+    // case TS_CMD_SD_FORMAT: //Format SD card
+    //   formatExFat();
+    //   break;
+    // #endif
 
     default:
       return false;
